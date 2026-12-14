@@ -77,11 +77,15 @@ Chef gives the box of $9$ to one child and the boxes of $4$ and $5$ to the other
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:13:53.769Z  
+**Submitted:** 2026-12-14T16:16:50.942Z  
 
 ```py
 # cook your dish here
-
+a,b,c = map(int,input().split())
+if a+b == c or a+c == b or b+c == a:
+    print("yes")
+else:
+    print("no")
 ```
 
 ---
