@@ -78,12 +78,16 @@ Every letter is a vowel, so the answer is  **$5$**.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:28:05.482Z  
+**Submitted:** 2026-12-14T16:28:49.359Z  
 
 ```py
-# cook your dish here
-s = input()
+n = int(input().strip())
+s = input().strip()
 
+vowels = {'a', 'e', 'i', 'o', 'u'}
+count = sum(1 for ch in s if ch in vowels)
+
+print(count)
 ```
 
 ---
